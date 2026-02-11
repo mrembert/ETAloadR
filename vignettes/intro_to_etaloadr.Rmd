@@ -1,0 +1,82 @@
+---
+title: "Introduction to ETAloadR"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Introduction to ETAloadR}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+    collapse = TRUE,
+    comment = "#>"
+)
+```
+
+## Overview
+
+`ETAloadR` simplifies the process of accessing and cleaning Employment and Training Administration (ETA) data from the Department of Labor (DOL).
+
+The package handles:
+1.  **Downloading**: Fetching CSVs from the DOL website.
+2.  **Cleaning**: Renaming cryptic columns (e.g., `c1`, `c2`) to human-readable names using a robust data dictionary.
+3.  **Reshaping**: Converting data to long format for analysis.
+
+## Setup
+
+```r
+library(ETAloadR)
+# If not installed, source locally for testing:
+# source("R/get_eta_report.R")
+# source("R/utils.R")
+```
+
+## Inspecting the Data Dictionary
+
+You can explore available reports and variables using `view_dictionary()`:
+
+```r
+# View all mappings
+head(view_dictionary())
+
+# Filter for a specific report (e.g., ETA 539 - Weekly Claims)
+eta539_dict <- view_dictionary("eta539")
+head(eta539_dict)
+```
+
+## Downloading Data
+
+The main function is `get_eta_report()`.
+
+### Basic Usage
+
+Download and view the latest weekly claims data (ETA 539):
+
+```r
+# defaults to wide format with clean names
+claims_data <- get_eta_report("eta539")
+head(claims_data)
+```
+
+### Filtering by Date
+
+You can filter by date using `start_date` and `end_date` (format YYYY-MM-DD):
+
+```r
+recent_claims <- get_eta_report("eta539", start_date = "2023-01-01")
+head(recent_claims)
+```
+
+### Reshaping Data
+
+To analyze multiple metrics together, get the data in long format:
+
+```r
+claims_long <- get_eta_report("eta539", format = "long")
+head(claims_long)
+```
+
+## Advanced: Updating the Dictionary
+
+The package includes a script `dev/scrape_dictionary.R` that can re-scrape the DOL Data Map PDF to update definitions if they change. This ensures your package stays up to date with official documentation.

@@ -1,0 +1,62 @@
+report_type,report_description,csv_url,reporting_frequency,url_status
+eta191,ETA 191 – UCFE/UCX Fund Expenditures (Regular),https://oui.doleta.gov/unemploy/csv/ar191.csv,Weekly,confirmed
+eta191sb,ETA 191SB – UCFE/UCX Fund Expenditures by Agency (Supplemental),https://oui.doleta.gov/unemploy/csv/ar191sb.csv,Weekly,inferred
+eta203,ETA 203 – Characteristics of Insured Unemployed (Regular),https://oui.doleta.gov/unemploy/csv/ar203.csv,Monthly,confirmed
+eta204,ETA 204 – Employer Tax Contributions / Experience Rating (Regular),https://oui.doleta.gov/unemploy/csv/ar204.csv,Annual,confirmed
+eta204_benefitratio,ETA 204 – Experience Rating Distribution – Benefit Ratio States,https://oui.doleta.gov/unemploy/csv/ar204b.csv,Annual,inferred
+eta204_reserveratio,ETA 204 – Experience Rating Distribution – Reserve Ratio States,https://oui.doleta.gov/unemploy/csv/ar204r.csv,Annual,inferred
+eta207,ETA 207 – Nonmonetary Determinations (Regular UI),https://oui.doleta.gov/unemploy/csv/ar207.csv,Quarterly,confirmed
+eta207_eb,ETA 207 – Nonmonetary Determinations (Extended Benefits),https://oui.doleta.gov/unemploy/csv/ae207.csv,Quarterly,confirmed
+eta207_teuc,ETA 207 – Nonmonetary Determinations (TEUC – 2002 extension),https://oui.doleta.gov/unemploy/csv/at207.csv,Quarterly,inferred
+eta207_euc,ETA 207 – Nonmonetary Determinations (EUC – Emergency UC),https://oui.doleta.gov/unemploy/csv/ac207.csv,Quarterly,inferred
+eta207_euc2008,ETA 207 – Nonmonetary Determinations (EUC 2008),https://oui.doleta.gov/unemploy/csv/au207.csv,Quarterly,inferred
+eta207_peuc,ETA 207 – Nonmonetary Determinations (PEUC – Pandemic Emergency UC),https://oui.doleta.gov/unemploy/csv/ap207.csv,Quarterly,inferred
+eta218,ETA 218 – Benefit Rights and Experience (Regular UI),https://oui.doleta.gov/unemploy/csv/ar218.csv,Quarterly,confirmed
+eta218_eb,ETA 218 – Benefit Rights and Experience (Extended Benefits),https://oui.doleta.gov/unemploy/csv/ae218.csv,Quarterly,inferred
+eta218_teuc,ETA 218 – Benefit Rights and Experience (TEUC),https://oui.doleta.gov/unemploy/csv/at218.csv,Quarterly,inferred
+eta218_euc,ETA 218 – Benefit Rights and Experience (EUC),https://oui.doleta.gov/unemploy/csv/ac218.csv,Quarterly,confirmed
+eta218_euc2008,ETA 218 – Benefit Rights and Experience (EUC 2008),https://oui.doleta.gov/unemploy/csv/au218.csv,Quarterly,inferred
+eta218_peuc,ETA 218 – Benefit Rights and Experience (PEUC),https://oui.doleta.gov/unemploy/csv/ap218.csv,Quarterly,inferred
+eta227,ETA 227 – Overpayment Detection and Recovery Activities (Regular UI),https://oui.doleta.gov/unemploy/csv/ar227.csv,Quarterly,confirmed
+eta227_euc,ETA 227 – Overpayment Detection and Recovery Activities (EUC),https://oui.doleta.gov/unemploy/csv/ac227.csv,Quarterly,inferred
+eta539,ETA 539 – Unemployment Insurance Weekly Claims and Extended Benefit Trigger Data,https://oui.doleta.gov/unemploy/csv/ar539.csv,Weekly,confirmed
+eta581,ETA 581 – Contribution Operations,https://oui.doleta.gov/unemploy/csv/ar581.csv,Quarterly,confirmed
+eta586,ETA 586 – Significant Measures of Unemployment Insurance Activities (Interstate),https://oui.doleta.gov/unemploy/csv/ar586.csv,Monthly,confirmed
+eta902,ETA 902 – Disaster Unemployment Assistance (DUA) Activities,https://oui.doleta.gov/unemploy/csv/ar902.csv,Monthly,confirmed
+eta902p,ETA 902P – Pandemic Unemployment Assistance (PUA) Activities,https://oui.doleta.gov/unemploy/csv/ap902.csv,Monthly,confirmed
+eta902m,ETA 902M – Mixed Earners Unemployment Compensation (MEUC) Activities,https://oui.doleta.gov/unemploy/csv/am902.csv,Monthly,inferred
+eta2112,ETA 2112 – UI Financial Transaction Summary (Regular),https://oui.doleta.gov/unemploy/csv/ar2112.csv,Monthly,confirmed
+eta2112_euc,ETA 2112 – UI Financial Transaction Summary (EUC),https://oui.doleta.gov/unemploy/csv/ac2112.csv,Monthly,inferred
+eta5130,ETA 5130 – Benefit Appeals (Regular UI),https://oui.doleta.gov/unemploy/csv/ar5130.csv,Quarterly,confirmed
+eta5130_eb,ETA 5130 – Benefit Appeals (Extended Benefits),https://oui.doleta.gov/unemploy/csv/ae5130.csv,Quarterly,inferred
+eta5130_teuc,ETA 5130 – Benefit Appeals (TEUC),https://oui.doleta.gov/unemploy/csv/at5130.csv,Quarterly,inferred
+eta5130_euc2008,ETA 5130 – Benefit Appeals (EUC 2008),https://oui.doleta.gov/unemploy/csv/au5130.csv,Quarterly,inferred
+eta5130_peuc,ETA 5130 – Benefit Appeals (PEUC),https://oui.doleta.gov/unemploy/csv/ap5130.csv,Quarterly,inferred
+eta5159,ETA 5159 – Claims and Payment Activities (Regular UI),https://oui.doleta.gov/unemploy/csv/ar5159.csv,Monthly,confirmed
+eta5159_ws,ETA 5159 – Claims and Payment Activities (Workshare / STC),https://oui.doleta.gov/unemploy/csv/ar5159ws.csv,Monthly,inferred
+eta5159_teuc,ETA 5159 – Claims and Payment Activities (TEUC),https://oui.doleta.gov/unemploy/csv/at5159.csv,Monthly,confirmed
+eta5159_euc,ETA 5159 – Claims and Payment Activities (EUC),https://oui.doleta.gov/unemploy/csv/ac5159.csv,Monthly,confirmed
+eta8401,ETA 8401 – Benefit Payment Account Analysis (Benefit Payment Account),https://oui.doleta.gov/unemploy/csv/ar8401.csv,Monthly,confirmed
+eta8405,ETA 8405 – Benefit Payment Account Analysis (Clearing Account),https://oui.doleta.gov/unemploy/csv/ar8405.csv,Monthly,confirmed
+eta8413,ETA 8413 – UC Fund Benefit Payment Account Analysis,https://oui.doleta.gov/unemploy/csv/ar8413.csv,Monthly,inferred
+eta8414,ETA 8414 – UC Fund Clearing Account Analysis,https://oui.doleta.gov/unemploy/csv/ar8414.csv,Monthly,inferred
+eta9016,ETA 9016 – Alien Claims Activity,https://oui.doleta.gov/unemploy/csv/ar9016.csv,Quarterly,confirmed
+eta9047,ETA 9047 – New Hire Crossmatch,https://oui.doleta.gov/unemploy/csv/ar9047.csv,Quarterly,confirmed
+eta9048,ETA 9048 – Worker Profiling and Reemployment Services (WPRS) Activities,https://oui.doleta.gov/unemploy/csv/ar9048.csv,Quarterly,confirmed
+eta9049,ETA 9049 – WPRS Outcomes,https://oui.doleta.gov/unemploy/csv/ar9049.csv,Quarterly,confirmed
+eta9050_allfirstpayments,ETA 9050 – First Payment Time Lapse – All First Payments,https://oui.doleta.gov/unemploy/csv/ar9050.csv,Monthly,confirmed
+eta9050_partialfirstpayments,ETA 9050 – First Payment Time Lapse – Partial First Payments Only,https://oui.doleta.gov/unemploy/csv/ar9050p.csv,Monthly,inferred
+eta9050_workshare,ETA 9050 – First Payment Time Lapse – Workshare / STC,https://oui.doleta.gov/unemploy/csv/ar9050ws.csv,Monthly,inferred
+eta9051_allcontinuedweeks,ETA 9051 – Continued Claims Time Lapse – All Continued Weeks,https://oui.doleta.gov/unemploy/csv/ar9051.csv,Monthly,confirmed
+eta9051_partialcontinuedweeks,ETA 9051 – Continued Claims Time Lapse – Partial Weeks Only,https://oui.doleta.gov/unemploy/csv/ar9051p.csv,Monthly,inferred
+eta9051_workshare,ETA 9051 – Continued Claims Time Lapse – Workshare / STC,https://oui.doleta.gov/unemploy/csv/ar9051ws.csv,Monthly,inferred
+eta9052,ETA 9052 – Nonmonetary Determination Time Lapse,https://oui.doleta.gov/unemploy/csv/ar9052.csv,Monthly,confirmed
+eta9054l,ETA 9054L – Lower Authority Appeal Time Lapse,https://oui.doleta.gov/unemploy/csv/ar9054l.csv,Monthly,confirmed
+eta9054h,ETA 9054H – Higher Authority Appeal Time Lapse,https://oui.doleta.gov/unemploy/csv/ar9054h.csv,Monthly,confirmed
+eta9055l,ETA 9055L – Lower Authority Pending Case Age,https://oui.doleta.gov/unemploy/csv/ar9055l.csv,Monthly,confirmed
+eta9055h,ETA 9055H – Higher Authority Pending Case Age,https://oui.doleta.gov/unemploy/csv/ar9055h.csv,Monthly,confirmed
+eta9128,ETA 9128 – Reemployment and Eligibility Assessment (REA) Activities,https://oui.doleta.gov/unemploy/csv/ar9128.csv,Quarterly,confirmed
+eta9129,ETA 9129 – REA / UI Program Outcomes,https://oui.doleta.gov/unemploy/csv/ar9129.csv,Quarterly,confirmed
+eta9161,ETA 9161 – Self-Employment Assistance (SEA) Activities – Regular UI,https://oui.doleta.gov/unemploy/csv/ar9161.csv,Quarterly,confirmed
+eta9161b,ETA 9161B – Self-Employment Assistance (SEA) – Extended Benefits,https://oui.doleta.gov/unemploy/csv/ar9161b.csv,Quarterly,inferred
+eta9161c,ETA 9161C – Self-Employment Assistance (SEA) – Federal Programs,https://oui.doleta.gov/unemploy/csv/ar9161c.csv,Quarterly,inferred

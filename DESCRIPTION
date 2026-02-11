@@ -1,0 +1,23 @@
+Package: ETAloadR
+Title: Download and Process ETA Data
+Version: 0.1.0
+Authors@R: 
+    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
+Description: Tools to download, parse, and clean Employment and Training 
+    Administration (ETA) reports from the Department of Labor website.
+    Includes data dictionaries to map cryptic column headers to readable names.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.2.3
+Imports: 
+    dplyr,
+    readr,
+    tidyr,
+    lubridate,
+    stringr,
+    httr
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

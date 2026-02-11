@@ -1,0 +1,13 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.Rbuildignore
+inst/doc
+*.tar.gz
+*.zip
+dev/test_output*
+dev/*.R
+dev/*.ps1
+dev/*.py
+!dev/test_manual_dict.R
